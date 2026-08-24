@@ -1,0 +1,9 @@
+com\workfolk\portal\job\Job.class
+com\workfolk\portal\job\JobRequest.class
+com\workfolk\portal\JobPortalApplication.class
+com\workfolk\portal\auth\User.class
+com\workfolk\portal\auth\AuthRequest.class
+com\workfolk\portal\job\JobController.class
+com\workfolk\portal\auth\AuthController.class
+com\workfolk\portal\auth\UserRepository.class
+com\workfolk\portal\job\JobRepository.class
